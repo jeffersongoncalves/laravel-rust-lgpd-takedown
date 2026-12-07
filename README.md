@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD Takedown
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-takedown?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-takedown/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-takedown?style=flat-square)](LICENSE.md)
+
 Notice and takedown for children and adolescents (ECA Digital, Lei 15.211/2025, arts. 27 to 30, and Decreto 12.880/2026) for [Laravel for Rust](https://laravel.com/rust):
 
 - **Identified notices** (art. 29, § 2): name and a valid email, through code or a public endpoint (arts. 28 and 29, § 3).
