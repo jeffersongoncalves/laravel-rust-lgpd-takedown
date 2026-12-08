@@ -24,8 +24,8 @@ Rust port of [jeffersongoncalves/laravel-lgpd-takedown](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-lgpd-takedown = "0.1"
-laravel-rust-privacy = "0.2"
+jeffersongoncalves-laravel-rust-lgpd-takedown = "0.1"
+jeffersongoncalves-laravel-rust-privacy = "0.2"
 ```
 
 Reportable content is declared by table: taking it down sets a nullable timestamp column (hide rows where it is set), restoring clears it.
